@@ -4,7 +4,7 @@ description: Install ADBC (Arrow Database Connectivity) drivers with dbc. Use wh
 license: Apache-2.0
 metadata:
   author: Columnar
-  version: "1.1.2"
+  version: "1.2.0"
 ---
 
 # dbc Skill
@@ -27,23 +27,11 @@ If none of the above options are available, stop and ask the user if they want t
 ## Most Important Commands
 
 - `dbc install <driver>` - Install a driver (e.g., `dbc install snowflake`)
-- `dbc search [pattern]` - Search for a driver using a pattern (e.g., `dbc search sql`). Also lists installed drivers (see below).
+- `dbc list` - List installed drivers
+- `dbc search [pattern]` - Search for a driver using a pattern (e.g., `dbc search sql`)
 - `dbc info <driver>` - Get driver details
 
 Run `dbc --help` to learn about other commands.
-
-## Listing Installed Drivers
-
-**There is no `dbc list` command. Do not run `dbc list` — it will fail.**
-
-To see which drivers are already installed, run `dbc search` with no arguments (or with a pattern) and look for entries marked `[installed: ...]` in the output. For example:
-
-```
-postgresql   An ADBC driver for PostgreSQL ...   [installed: user=>1.11.0]
-snowflake    An ADBC driver for Snowflake  ...   [installed: user=>1.10.3]
-```
-
-Entries without an `[installed: ...]` tag are available but not yet installed.
 
 ## Project Workflow
 
